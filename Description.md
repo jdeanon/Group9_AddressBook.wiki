@@ -28,4 +28,5 @@ This project is a working GUI application of an Address Book. A user can display
 
 
 ## Scrum Board: 
-- show a screen shot that is READABLE (make it large enough) that shows the final Scrum Board with various taks and who completed them
+- show a screen shot that is READABLE (make it large enough) that shows the final Scrum Board with various talks and who completed them
+![](https://github.com/jdeanon/Group9_AddressBook/blob/master/scrumboard.png)
