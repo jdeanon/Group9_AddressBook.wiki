@@ -13,13 +13,18 @@ Place screenshots of UPDATED (has a new entry) database table AND output shown i
 
 ![](https://github.com/jdeanon/Group9_AddressBook/blob/master/screenshot03.png)
 ![](https://github.com/jdeanon/Group9_AddressBook/blob/master/screenshot04.png)
+![](https://github.com/jdeanon/Group9_AddressBook/blob/master/screenshot05.png)
 
 ## Work Instance 3: 
 - immediately following D.2 do a removal of a entry followed by a listing
 Place screenshots of UPDATED (has removed an entry) ADDRESSBOOKENTRY database table AND output shown in GUI of program here.
 
-
+![](https://github.com/jdeanon/Group9_AddressBook/blob/master/screenshot06.png)
+![](https://github.com/jdeanon/Group9_AddressBook/blob/master/screenshot07.png)
+![](https://github.com/jdeanon/Group9_AddressBook/blob/master/screenshot08.png)
 
 ## Work Instance 4: 
 - immediately following D.3 do a find using input that should retrieve at least one entry. Now do a find using input that should retrieve no entries.
 Place screenshots of each find here.
+
+![](https://github.com/jdeanon/Group9_AddressBook/blob/master/screenshot09.png)
