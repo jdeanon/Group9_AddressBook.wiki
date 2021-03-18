@@ -8,10 +8,10 @@ Working: screenshots showing your Java Application working (capture screen dumps
 Show result in ADRESSBOOKENTRY database table.
 Place screenshots of UPDATED (has a new entry) database table AND output shown in GUI of program here.
 
-## Work Intsance 3: 
-- immediately folllowing D.2 do a removal of a entry followed by a listing
+## Work Instance 3: 
+- immediately following D.2 do a removal of a entry followed by a listing
 Place screenshots of UPDATED (has removed an entry) ADDRESSBOOKENTRY database table AND output shown in GUI of program here.
 
 ## Work Instance 4: 
-- immediately followin D.3 do a find using input that should retrieve at least one entry. Now do a find using input that should retrieve no entries.
+- immediately following D.3 do a find using input that should retrieve at least one entry. Now do a find using input that should retrieve no entries.
 Place screenshots of each find here.
