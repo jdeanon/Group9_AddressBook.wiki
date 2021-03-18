@@ -1,7 +1,7 @@
 
 Working: screenshots showing your Java Application working (capture screen dumps into a word document) for the following cases:
 ## Work Instance 1: 
-- Read in entries from database followed by listing. The database must contain a minimum of 5 addresses. Place screenshots of database table and output shown in GUI of program here.
+- Read in entries from database followed by listing. The database must contain a minimum of 5 addresses. Place screenshots of database table and output shown in GUI of program here.![](https://github.com/jdeanon/Group9_AddressBook/blob/master/Screenshot1.png)
 
 ## Work Instance 2: 
 - immediately following D.1 do an addition of new AddressEntry object followed by a listing
