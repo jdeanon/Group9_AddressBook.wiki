@@ -1,29 +1,29 @@
 Description - give a detailed description of how your system works including:
 
 ## State of System: 
-- a description of what parts are or are not working ---give details. If your system is NOT working and you do not show screenshots of how it is failing and show you have through screen shots tried to insert breakpoints and done debugging you will have points taken off.
-## List of Classes: 
-- with brief desciption of purpose, discuss any data structures/algorithms used their efficiency in relation to the main operations of our menu - loading, addition, removal, find, listing, saving. Use O(n) terminonlogy where n is the number of entries.
+This project is a working GUI application of an Address Book. A user can display addresses from a previously filled database, create new entries, update, and find entries.
 
+## List of Classes:
 #### Address class
-- 
+- instance of an address consisting of street, city, state, and zip
 #### AddressEntry class
-- 
+- instance of a single address entry consisting of a user's name and address
 #### Name class 
-- 
+- instance of a person's first and last name
 #### AddressBook class 
--
+- instance of a collection of AddressEntry objects
+- AddressEntries are stored in a Vector class
 #### AddressBookApplication class
 - main class to run the project
 - prints out data to terminal
 #### DataBaseConnect class 
-- 
+- connects to Oracle database
 #### AddressBookGUI class 
-- 
+- main gui class that runs the application
 #### FindEntryGUI class
-- 
+- gui class that finds and displays search results
 #### Menu class 
-- 
+- prompts user for address entry info in the terminal
 
 
 
