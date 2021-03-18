@@ -7,4 +7,4 @@ Design - contains the following
 ## Code Design: 
 - UML Class Hierarchy Diagram: showing Hierarchy and Cardinality and Object Associations for this project
 
-https://github.com/jdeanon/Group9_AddressBook/blob/master/uml.png
+![](https://github.com/jdeanon/Group9_AddressBook/blob/master/uml.png)
