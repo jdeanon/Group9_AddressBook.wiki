@@ -1,2 +1,2 @@
-Code Documentation 
-- Posting of JavaDoc code to your server account. Turn in URL to website. Every class, its variables and methods MUST be documented/described --not just listed.
+### Code Documentation 
+Here is the [Javadocs](http://csweb01.csueastbay.edu/~gv9795/cs_401/project2_docs/) documentation for our project
